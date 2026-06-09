@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A5智能景区导览</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>A5景区数字人导览</h1>
+      <p>智能问答、景点列表、路线推荐与导览服务，一站式体验。</p>
+      <a class="button" href="/admin">后台资料管理</a>
+    </div>
+    <div class="hero-avatar">
+      <img src="https://img.icons8.com/emoji/96/000000/robot-face.png" alt="数字人" />
+      <p>您好，我是您的景区导览数字人，请问有什么可以帮您？</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card card-full-width">
+      <h2>AI 对话</h2>
+      <div id="chatList" class="chat-list"></div>
+      <div class="chat-panel">
+        <textarea id="chatInput" placeholder="和数字人聊天，例如：景区开放时间是什么？" rows="3"></textarea>
+        <button id="sendChatButton">发送消息</button>
+      </div>
+      <div id="answerBlock" class="answer-block hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2>景点列表</h2>
+      <div id="attractionList" class="list-grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>路线推荐</h2>
+      <div id="routeList" class="list-grid"></div>
+    </section>
+
+    <section class="card card-full-width">
+      <h2>景区知识库</h2>
+      <div id="knowledgeList" class="knowledge-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 A5景区 AI 导览服务</p>
+  </footer>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

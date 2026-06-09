@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>后台资料管理 - A5景区</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <header class="admin-header">
+    <h1>后台资料管理</h1>
+    <a class="button button-secondary" href="/">返回首页</a>
+  </header>
+
+  <main class="container admin-container">
+    <section class="card">
+      <h2>添加新景点</h2>
+      <form id="attractionForm" class="form-grid">
+        <label>名称 <input type="text" name="name" required /></label>
+        <label>描述 <textarea name="description" rows="3" required></textarea></label>
+        <label>亮点（逗号分隔） <input type="text" name="highlights" /></label>
+        <label>推荐时长（分钟） <input type="number" name="duration_minutes" min="10" value="60" /></label>
+        <button type="submit">保存景点</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>添加知识库问答</h2>
+      <form id="knowledgeForm" class="form-grid">
+        <label>问题 <input type="text" name="question" required /></label>
+        <label>答案 <textarea name="answer" rows="3" required></textarea></label>
+        <button type="submit">保存知识</button>
+      </form>
+    </section>
+
+    <section class="card card-full-width">
+      <h2>现有景点</h2>
+      <div id="adminAttractionList" class="list-grid"></div>
+    </section>
+
+    <section class="card card-full-width">
+      <h2>知识库条目</h2>
+      <div id="adminKnowledgeList" class="knowledge-list"></div>
+    </section>
+  </main>
+
+  <script src="/static/js/admin.js"></script>
+</body>
+</html>
